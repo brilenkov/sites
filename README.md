@@ -1,30 +1,38 @@
-# sites
+﻿# sites
 
-Статический сайт-история «Взгляд» — Алексей Бриленков.
+РЎС‚Р°С‚РёС‡РµСЃРєРёР№ СЃР°Р№С‚-РёСЃС‚РѕСЂРёСЏ В«Р’Р·РіР»СЏРґВ» вЂ” РђР»РµРєСЃРµР№ Р‘СЂРёР»РµРЅРєРѕРІ.
 
 **GitHub Pages:** https://brilenkov.github.io/sites/
 
-## Структура
+## РЎС‚СЂСѓРєС‚СѓСЂР°
 
-- `site/` — готовый статический сайт (HTML/CSS/JS, без сборки).
-- `.github/workflows/pages.yml` — деплой на GitHub Pages через Actions.
+- `site/` вЂ” РіРѕС‚РѕРІС‹Р№ СЃС‚Р°С‚РёС‡РµСЃРєРёР№ СЃР°Р№С‚ (HTML/CSS/JS, Р±РµР· СЃР±РѕСЂРєРё).
+- `.github/workflows/pages.yml` вЂ” РґРµРїР»РѕР№ РЅР° GitHub Pages С‡РµСЂРµР· Actions.
 
-## Локальный запуск
+## Р›РѕРєР°Р»СЊРЅС‹Р№ Р·Р°РїСѓСЃРє
 
 ```powershell
 cd site
 python -m http.server 4173
 ```
 
-Открыть `http://localhost:4173`.
+РћС‚РєСЂС‹С‚СЊ `http://localhost:4173`.
 
-## Публикация
+## РџСѓР±Р»РёРєР°С†РёСЏ
 
-Любой push в `main` запускает GitHub Actions и публикует содержимое `site/` на GitHub Pages.
+Р›СЋР±РѕР№ push РІ `main` Р·Р°РїСѓСЃРєР°РµС‚ GitHub Actions Рё РїСѓР±Р»РёРєСѓРµС‚ СЃРѕРґРµСЂР¶РёРјРѕРµ `site/` РЅР° GitHub Pages.
 
-## Контакты
+## РљРѕРЅС‚Р°РєС‚С‹
 
 - Telegram: [@alexenur_photo](https://t.me/alexenur_photo)
 - VK: [vk.com/alexenur_photo](https://vk.com/alexenur_photo)
 - Email: alexey.brilenkov@gmail.com
-- Телефон: +7 908 503-85-35
+- РўРµР»РµС„РѕРЅ: +7 908 503-85-35
+
+## Видео и посты
+
+- [Видео 1080x1920](media/vzglyad-story-1080x1920.mp4)
+- [Обложка](media/vzglyad-cover-1080x1920.jpg)
+- [Пост для ВК](media/post-vk.md)
+- [Пост для Telegram](media/post-tg.md)
+
